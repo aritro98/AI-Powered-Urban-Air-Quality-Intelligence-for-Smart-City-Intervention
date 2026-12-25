@@ -29,11 +29,7 @@ The platform currently includes:
 India's air quality crisis is not a Delhi problem - it is a national urban crisis. In 2024-25, Delhi averaged an AQI of 218 (classified 'Poor' or worse for over 200 days), but the situation across other metros is nearly as severe: Mumbai recorded dangerous AQI levels on over 60 days in 2024, Kolkata averaged AQI above 150 for large parts of the winter season, and Bengaluru and Chennai - long considered relatively clean cities - have seen measurable deterioration as vehicle density and construction activity surge. CPCB's National Air Quality data for 2024 shows that 24 of India's 50 most polluted cities are Tier 1 or Tier 2 urban centres. The Lancet Planetary Health journal estimated 1.67 million premature deaths annually from air pollution in India - a public health burden that falls disproportionately on urban populations. Despite India deploying over 900 Continuous Ambient Air Quality Monitoring Stations (CAAQMS) under the National Clean Air Programme, a 2024 CAG audit found that only 31% of cities with monitoring data had any actionable multi-agency response protocols linked to those readings. The data exists. The intelligence layer to act on it does not.  City administrations need more than dashboards. They need geospatial attribution (which sources are responsible at this location, right now), predictive forecasting (what will AQI be in 24 hours at ward level), and enforcement intelligence (where to deploy inspectors for maximum impact). That combination does not exist today.
 
 ## Challenge Statement
-Build an AI-powered Urban Air Quality Intelligence platform that fuses monitoring station data, satellite imagery, mobility feeds, meteorological forecasts, and geospatial land use layers to move from reactive monitoring to proactive, evidence-based intervention — giving city administrators the tools to reduce pollution at source rather than just measure it.
-
-In simple words:
-
-India has over 900 Continuous Ambient Air Quality Monitoring Stations (CAAQMS) deployed under the National Clean Air Programme. A 2024 CAG audit found that only 31% of cities with monitoring data had any actionable multi-agency response protocol linked to those readings. City officials look at these numbers and say "the air is bad today" — but they cannot do much about it because they do not know exactly why it is bad, where it is coming from, or how bad it will be tomorrow. This challenge asks you to build a platform that:
+The task is to build a platform that:
 
 Takes data from multiple sources simultaneously:
 - Air quality sensors → What is the AQI right now at each station?
@@ -182,9 +178,33 @@ The prototype includes 5 cities, 10 real coordinate zones each:
 1. Clone the repository:
 ```bash
 git clone https://github.com/aritro98/AI-Powered-Urban-Air-Quality-Intelligence-for-Smart-City-Intervention.git
-cd aqi-backend
+cd AI-Powered-Urban-Air-Quality-Intelligence-for-Smart-City-Intervention/aqi-backend
+```
+
+2. Create a virtual environment
+```bash
+python -m venv .venv
+```
+Activate it:
+- Windows Powershell
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+- macOS / Linux
+```bash
+source .venv/bin/activate
+```
+
+3. Install dependencies
+```bash
+python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
+
+4. Configure environment variables
+Copy `.env.example` to `.env`.
+- Windows Powershell
+
 2. Create a .env file and configure API keys (optional but recommended)
 ```bash
 cd .env
