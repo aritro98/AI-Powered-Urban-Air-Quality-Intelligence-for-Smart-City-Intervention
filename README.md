@@ -202,6 +202,7 @@ pip install -r requirements.txt
 ```
 
 4. Configure environment variables
+
 Copy `.env.example` to `.env`.
 - Windows Powershell
 
