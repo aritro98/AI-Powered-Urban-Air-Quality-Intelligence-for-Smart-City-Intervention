@@ -211,8 +211,6 @@ Copy-Item .env.example .env
 cp .env.example .env
 ```
 Edit `.env` and add the API keys where available (optional but recommended).
-
-```
 | Key | Where to get it | Without it |
 |----|----|----|
 | `NASA_FIRMS_MAP_KEY` | https://firms.modaps.eosdis.nasa.gov/api/map_key/ | Thermal anomaly count falls back to seeded estimate |
