@@ -201,19 +201,17 @@ python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-4. Configure environment variables
-
-Copy `.env.example` to `.env`.
+4. Create a .env file then configure environment variables and copy `.env.example` to `.env`
 - Windows Powershell
-
-2. Create a .env file and configure API keys (optional but recommended)
+```powershell
+Copy-Item .env.example .env
+```
+- macOS / Linux
 ```bash
-cd .env
-# Edit .env and fill in your keys:
-ANTHROPIC_API_KEY=your_anthropic_key
-OPENAQ_API_KEY=your_openaq_key
-NASA_FIRMS_MAP_KEY=your_nasa_firms_key
-TOMTOM_API_KEY=your_tomtom_key
+cp .env.example .env
+```
+Edit `.env` and add the API keys where available (optional but recommended).
+
 ```
 | Key | Where to get it | Without it |
 |----|----|----|
@@ -224,7 +222,7 @@ TOMTOM_API_KEY=your_tomtom_key
 
 > **The app runs fully without the ANTHROPIC_API_KEY.** Every agent has a clearly-labeled fallback. LIVE vs FALLBACK is shown on every data widget.
 
-3. Start the backend
+5. Start the backend
 ```bash
 uvicorn main:app --reload --port 8000
 ```
